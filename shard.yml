@@ -1,0 +1,10 @@
+name: ara5908
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Planting & Harvests Guide — Guide to planting spacing and density (ARA 5908, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5908:
+    main: src/main.cr
